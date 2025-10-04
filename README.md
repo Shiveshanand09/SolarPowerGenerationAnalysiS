@@ -33,7 +33,3 @@ pip install -r requirements.txt
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request or open an Issue if you find any bugs or have suggestions for improvements.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
